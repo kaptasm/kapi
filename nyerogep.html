@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nyerogep</title>
+    <link rel="stylesheet" href="bootstrap.css">
+    <link rel="stylesheet" href="nyerogep.css">
+</head>
+
+<body>
+    <h1>Nyerőgép</h1>
+    <script>
+        function getRandomInt(min, max) {
+            return Math.floor(Math.random() * (max - min + 1)) + min;
+        }
+
+        const szam1 = getRandomInt(1, 3);
+        const szam2 = getRandomInt(1, 3);
+        const szam3 = getRandomInt(1, 3);
+
+        document.write(szam1, szam2, szam3, '<br>');
+
+        if (szam1 == 1) {
+            document.write('<img src="kepek/kep1.png" alt="">');
+        }
+        else if (szam1 == 2) {
+            document.write('<img src="kepek/kep2.png" alt="">');
+        }
+        else if (szam1 == 3) {
+            document.write('<img src="kepek/kep3.png" alt="">');
+        }
+
+
+
+        if (szam2 == 1) {
+            document.write('<img src="kepek/kep1.png" alt="">');
+        }
+        else if (szam2 == 2) {
+            document.write('<img src="kepek/kep2.png" alt="">');
+        }
+        else if (szam2 == 3) {
+            document.write('<img src="kepek/kep3.png" alt="">');
+        }
+
+
+        if (szam3 == 1) {
+            document.write('<img src="kepek/kep1.png" alt=""> <br>');
+        }
+        else if (szam3 == 2) {
+            document.write('<img src="kepek/kep2.png" alt=""> <br>');
+        }
+        else if (szam3 == 3) {
+            document.write('<img src="kepek/kep3.png" alt=""> <br>');
+        }
+
+
+        if (szam1 == 1 && szam2 == 1 && szam3 == 1) {
+            document.write('Nyertél! <br>')
+        }
+
+        else if (szam1 == 2 && szam2 == 2 && szam3 == 2) {
+            document.write('Nyertél! <br>')
+        }
+
+        else if (szam1 == 3 && szam2 == 3 && szam3 == 3) {
+            document.write('Nyertél! <br>')
+        }
+
+        function ujporgetes() {
+            location.reload();
+        }
+    </script>
+
+    <button id="gomb" onclick="ujporgetes()">új pörgetés</button>
+</body>
+
+
+</html>
